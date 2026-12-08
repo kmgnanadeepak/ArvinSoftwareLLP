@@ -635,6 +635,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       position: relative;
       overflow: clip;
       background: #0F132A;
+      min-height: 100vh;
+      min-height: 100svh;
+      display: flex;
+      flex-direction: column;
     }
 
     .hero-media-layer {
@@ -904,7 +908,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       <!-- Left Hero Copy -->
       <div class="lg:col-span-6 flex flex-col items-start reveal">
         <p class="font-body text-body-sm text-navy-muted mb-gutter-md tracking-wide uppercase" data-design-text-token="body-sm">
-          Arvin Software LLP
+          <!-- Arvin Software LLP -->
         </p>
 
         <!-- COMPONENT: typography-display -->
@@ -913,7 +917,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         </h1>
 
         <!-- COMPONENT: typography-body -->
-        <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-navy-muted text-pretty max-w-lg mb-gutter-xl">
+        <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-[#DADCEF] text-pretty max-w-lg mb-gutter-xl">
           We turn business challenges into thoughtfully engineered digital products. From platforms that connect people to systems that bring operations together, we build technology with a clear purpose: making things work better.
         </p>
 
@@ -927,21 +931,6 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <a href="#contact" data-component-id="button-secondary-dark" data-component-type="button" data-component-variant="secondary" class="glass-btn-secondary inline-flex items-center justify-center rounded-full text-on-navy-dark px-gutter-lg py-gutter-sm font-label text-label-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-lavender-glow">
             <span class="font-label text-label-lg" data-design-text-token="label-lg">Get in Touch</span>
           </a>
-        </div>
-      </div>
-
-      <!-- Right Hero Visual Tiles -->
-      <div class="lg:col-span-6 flex items-end justify-start lg:justify-end gap-gutter-md reveal reveal-delay-1">
-        <div class="art-stripes relative w-52 h-52 rounded-xl overflow-hidden p-gutter-md flex items-end">
-          <div class="art-sphere absolute -bottom-2 left-4 w-28 h-28 rounded-full opacity-95"></div>
-          <div class="absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-navy-dark/90 via-navy-dark/50 to-transparent"></div>
-          <span class="relative z-10 font-label text-label-md text-on-navy-dark" data-design-text-token="label-md">Digital products</span>
-        </div>
-
-        <div class="art-indigo-gradient relative w-60 min-h-[272px] rounded-xl overflow-hidden p-gutter-md flex items-end">
-          <div class="absolute top-6 right-5 w-32 h-32 rounded-full bg-surface/10"></div>
-          <div class="absolute top-24 left-8 w-28 h-28 rounded-sm bg-surface/10"></div>
-          <span class="relative z-10 font-label text-label-md text-on-navy-dark" data-design-text-token="label-md">Purposeful engineering</span>
         </div>
       </div>
     </section>
